@@ -31,6 +31,8 @@ Computer Science student at Fairfield University (Class of 2028) building full-s
 
 **Tools & Platforms:** Git · GitHub · GitHub Actions (CI) · Docker · Railway · Vercel · Playwright (E2E testing)
 
+**IT Administration:** Jamf · Apple School Manager · Microsoft SCCM/MECM · Active Directory (AD) · device deployment and management
+
 ## Experience
 
 ### Synchrony — iOS Engineer Intern / Project Lead · Stamford, CT
@@ -39,9 +41,11 @@ Computer Science student at Fairfield University (Class of 2028) building full-s
 - **Stack:** Swift · SwiftUI · Git
 
 ### Fairfield University ITS — Student IT Technician
-- Troubleshoot classroom AV and computer issues across campus
-- Set up and test equipment so rooms are ready before class starts
-- Support faculty and students with technology problems in person
+- Manage and deploy devices through Jamf and Apple School Manager: enrollment, profiles, apps, and updates for Apple devices across campus
+- Administer Windows endpoints with Microsoft SCCM/MECM: software deployment, imaging, and patching
+- Manage user and computer accounts in Active Directory (AD): provisioning, group membership, and access issues
+- Troubleshoot classroom AV and computer issues, and get rooms ready before class starts
+- **Platforms:** Jamf · Apple School Manager · SCCM/MECM · Active Directory
 
 ### Kangaroote LLC — Co-founder & Lead Web Developer · Jan 2025 – Present
 - Build and maintain the online storefront and product pages
