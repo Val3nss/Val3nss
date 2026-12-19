@@ -14,7 +14,19 @@ I build web apps and tools. I want to work in robotics and prosthetics after I g
 
 ---
 
-I came to the U.S. in 2023 from the Dominican Republic and started at Fairfield in 2024. I work in Fairfield ITS, going into classrooms across campus to fix the technology before class starts. Through Bellarmine I got the Synchrony internship in Stamford, where I led a team of students building an iOS app.
+## Experience
+
+**Synchrony — iOS Engineer Intern / Project Lead, Stamford**
+Led a team of students building an iOS app in Swift and SwiftUI, from planning to a working product in a few weeks.
+
+**Fairfield University ITS — Student IT Technician**
+Support classroom technology across campus: troubleshoot AV and computer issues, set up equipment, and get rooms ready before class starts.
+
+**Kangaroote LLC — Co-founder and Lead Web Developer**
+Build and maintain our online storefront and product pages with Next.js and TypeScript.
+
+**RNSC Technologies — Web Developer Support Associate**
+Support client websites, fix issues, and ship updates.
 
 Right now I am applying to Summer 2027 internships.
 
