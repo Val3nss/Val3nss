@@ -10,6 +10,8 @@
   <a href="https://github.com/Val3nss"><img src="https://img.shields.io/badge/GitHub-Val3nss-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://frontend-val3nss-projects.vercel.app/track-record"><img src="https://img.shields.io/badge/SportsEdge-Live%20Platform-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="SportsEdge"/></a>
   <a href="https://organicroutes.vercel.app"><img src="https://img.shields.io/badge/Organic%20Roots-Live%20Site-22c55e?style=for-the-badge&logo=vercel&logoColor=white" alt="Organic Roots"/></a>
+  <a href="https://kangaroote.com"><img src="https://img.shields.io/badge/Kangaroote-Live%20Store-f97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Kangaroote"/></a>
+  <a href="https://www.kangastyleshop.com/"><img src="https://img.shields.io/badge/Kangastyle_Shop-Live%20Store-ec4899?style=for-the-badge&logo=vercel&logoColor=white" alt="Kangastyle Shop"/></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Val3nss&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
@@ -23,7 +25,7 @@
 - 🎓 **B.A. in Computer Science** at **Fairfield University** (Class of 2028) — *School of Engineering and Computing*
 - 🚀 Building **production full-stack web & mobile products** from architecture to deployment
 - ⚽ Creator of **SportsEdge**, a live sports prediction platform with **120+ registered members**
-- 💼 **Co-founder & Lead Web Developer** at **Kangaroote LLC** | Former **iOS Engineer Intern / Project Lead** at **Synchrony**
+- 💼 **Co-founder & Lead Web Developer** at **[Kangaroote LLC](https://kangaroote.com)** & **[Kangastyle Shop](https://www.kangastyleshop.com/)** | Former **iOS Engineer Intern / Project Lead** at **Synchrony**
 - 🔭 Looking for **Summer 2027 Software Engineering Internships**
 - 🤖 Long-term interest in **robotics & prosthetics**
 - 🌍 Languages: **English · Spanish · Haitian Creole · French** *(intermediate)*
@@ -60,7 +62,10 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **IT & Enterprise Systems**  
-`Jamf` · `Apple School Manager` · `Microsoft SCCM / MECM` · `Active Directory (AD)`
+![Jamf](https://img.shields.io/badge/Jamf-24292F?style=for-the-badge&logo=apple&logoColor=white)
+![Apple School Manager](https://img.shields.io/badge/Apple_School_Manager-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Microsoft SCCM / MECM](https://img.shields.io/badge/Microsoft_SCCM_%2F_MECM-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory_(AD)-00A4EF?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
@@ -88,9 +93,20 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>Kangaroote — E-commerce Storefront</h3>
-      <p>Production online storefront built and operated as Co-founder & Lead Web Developer. Manages full product catalog, responsive UI, and ongoing store operations. <b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Vercel.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://kangaroote.com">Kangaroote</a> — E-commerce Storefront</h3>
+      <p>Production online storefront built and operated as Co-founder & Lead Web Developer. Manages full product catalog, responsive UI, and ongoing store operations.</p>
+      <ul>
+        <li><b>Live:</b> <a href="https://kangaroote.com">kangaroote.com</a></li>
+        <li><b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Vercel</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.kangastyleshop.com/">Kangastyle Shop</a> — E-commerce Storefront</h3>
+      <p>Live online retail storefront designed, deployed, and maintained for ongoing product drops and customer shopping experience.</p>
+      <ul>
+        <li><b>Live:</b> <a href="https://www.kangastyleshop.com/">kangastyleshop.com</a></li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -103,8 +119,8 @@
   Led a student developer team from planning to a working iOS app (`Swift` · `SwiftUI` · `Git`), coordinating tasks, code reviews, and delivery.
 - **Fairfield University ITS** — *Student IT Technician*  
   Manage campus Apple fleets (`Jamf`, `Apple School Manager`), Windows endpoints (`SCCM/MECM`), and `Active Directory` accounts; resolve classroom AV/hardware issues.
-- **Kangaroote LLC** — *Co-founder & Lead Web Developer* · Jan 2025 – Present  
-  Build and maintain the online storefront, product imports, and production fixes (`Next.js` · `TypeScript` · `Tailwind CSS` · `Vercel`).
+- **[Kangaroote LLC](https://kangaroote.com)** & **[Kangastyle Shop](https://www.kangastyleshop.com/)** — *Co-founder & Lead Web Developer* · Jan 2025 – Present  
+  Build and maintain online storefronts, product imports, and production fixes (`Next.js` · `TypeScript` · `Tailwind CSS` · `Vercel`).
 - **RNSC Technologies, LLC** — *Web Developer Support Associate* · Feb 2024 – Present  
   Maintain client websites, resolve production bugs, and ship ongoing page updates (`JavaScript` · `HTML` · `CSS`).
 
